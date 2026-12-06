@@ -16,6 +16,8 @@ https://live.sportstv.com.tr/hls/low/sportstv_hd/index.m3u8
 https://ekoltv-live.ercdn.net/ekolsport/ekolsport.m3u8
 #EXTINF:-1 tvg-name="Red Bull TV" tvg-country="AT" tvg-language="English" group-title="SPOR / Austria",Red Bull TV
 https://rbmn-live.akamaized.net/hls/live/590964/BoRB-AT/master.m3u8
+#EXTINF:-1 tvg-id="DTPlay.bo@SD" tvg-name="DT Play" tvg-country="BO" tvg-language="Spanish" group-title="SPOR / Bolivia",DT Play
+https://stmv1.deportetotal.com.bo/demo/demo/playlist.m3u8
 #EXTINF:-1 tvg-id="Esport3.es@SD" tvg-name="Esport3" tvg-country="ES" tvg-language="Catalan" group-title="SPOR / Spain",Esport3
 https://directes-tv-cat.3catdirectes.cat/live-content/esport3-hls/master.m3u8
 #EXTINF:-1 tvg-id="Teledeporte.es@SD" tvg-name="Teledeporte" tvg-country="ES" tvg-language="Spanish" group-title="SPOR / Spain",Teledeporte
