@@ -24,6 +24,8 @@ https://livetv.powerapp.com.tr/pturkakustik/akustik.smil/playlist.m3u8
 https://livetv.powerapp.com.tr/pturkslow/slow.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="PowerTurkTaptaze.tr@SD" tvg-name="PowerTurk Taptaze" tvg-country="TR" tvg-language="Turkish" group-title="EK TÜRKİYE / Music",PowerTurk Taptaze
 https://livetv.powerapp.com.tr/pturktaptaze/taptaze.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="RadyoGunes.tr@SD" tvg-name="Radyo Gunes" tvg-country="TR" tvg-language="Turkish" group-title="EK TÜRKİYE / Music",Radyo Gunes
+https://hls.radyogunes.com/live-video/visual.m3u8
 #EXTINF:-1 tvg-name="TRT EBA Ortaokul" tvg-country="TR" tvg-language="Turkish" group-title="EK TÜRKİYE / Education",TRT EBA Ortaokul
 https://tv-e-okul01.medya.trt.com.tr/master.m3u8
 #EXTINF:-1 tvg-id="TRTKurdi.tr" tvg-name="TRT Kurdî" tvg-country="TR" tvg-language="Kurdish;Turkish" group-title="EK TÜRKİYE / General",TRT Kurdî
